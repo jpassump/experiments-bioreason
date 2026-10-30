@@ -2,7 +2,7 @@ FROM nvcr.io/nvidia/pytorch:25.04-py3
 
 # Unset NVIDIA pip constraints
 
-RUN unset PIP_CONSTRAINT
+ENV PIP_CONSTRAINT=/dev/null
 
 # Set working directory
 
