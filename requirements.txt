@@ -4,7 +4,8 @@ transformers>=4.51.0,<5.0.0
 accelerate
 datasets
 peft
-pytorch_lightning
+#pytorch_lightning
+lightning
 wandb
 trl
 vllm>=0.9.0
