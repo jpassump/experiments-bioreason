@@ -36,3 +36,12 @@ safetensors
 requests
 tqdm
 pandas
+torchmetrics
+boto3
+dna-feature-viewer
+ipywidgets
+py3dmol
+pydssp
+pygtrie
+rdkit
+torchao
