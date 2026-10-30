@@ -18,7 +18,7 @@ RUN pip install -e ./BioReason-Pro --no-deps
 
 COPY experiments-bioreason/requirements.txt .
 
-COPY experiments-bioreason/gpu_requirements.txt
+COPY experiments-bioreason/gpu_requirements.txt .
 
 RUN pip install -r requirements.txt --no-deps
 
