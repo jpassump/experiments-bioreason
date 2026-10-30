@@ -38,7 +38,7 @@ tqdm
 pandas
 torchmetrics
 boto3
-dna-feature-viewer
+dna-features-viewer
 ipywidgets
 py3dmol
 pydssp
