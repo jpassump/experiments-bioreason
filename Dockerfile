@@ -26,4 +26,6 @@ RUN pip install -r requirements.txt --no-deps
 
 RUN pip install flash-attn --no-build-isolation --no-cache-dir
 
+RUN pip install torchmetrics --no-deps
+
 CMD ["/bin/bash"]
