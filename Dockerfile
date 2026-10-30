@@ -12,14 +12,18 @@ WORKDIR /workspace
 
 COPY BioReason-Pro/ ./BioReason-Pro/
 
+RUN pip install esm --no-deps
+
 RUN pip install -e ./BioReason-Pro --no-deps
 
 COPY experiments-bioreason/requirements.txt .
 
+COPY experiments-bioreason/gpu_requirements.txt
+
 RUN pip install -r requirements.txt --no-deps
 
-RUN pip install vllm==0.9.0 --no-deps
+RUN pip install -r gpu_requirements.txt --no-deps
 
-RUN pip install deepspeed --no-deps
+RUN pip install flash-attn --no-build-isolation --no-cache-dir
 
 CMD ["/bin/bash"]
