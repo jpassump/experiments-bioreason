@@ -7,9 +7,9 @@ peft
 pytorch_lightning
 wandb
 trl
-vllm>=0.9.0
+#vllm>=0.9.0
 bitsandbytes
-deepspeed
+#deepspeed
 unsloth
 unsloth_zoo
 biopython
