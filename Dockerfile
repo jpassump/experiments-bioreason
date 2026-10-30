@@ -18,6 +18,8 @@ COPY experiments-bioreason/requirements.txt .
 
 RUN pip install -r requirements.txt --no-deps
 
-RUN python -c "import torch; print('Torch:', torch.__version__); print('CUDA:', torch.cuda.is_available())"
+RUN pip install vllm==0.9.0 --no-deps
+
+RUN pip install deepspeed --no-deps
 
 CMD ["/bin/bash"]
