@@ -5,12 +5,11 @@ accelerate
 datasets
 peft
 pytorch_lightning
-#lightning
 wandb
 trl
-#vllm>=0.9.0
+vllm>=0.9.0
 bitsandbytes
-#deepspeed
+deepspeed
 unsloth
 unsloth_zoo
 biopython
@@ -27,7 +26,7 @@ goatools
 cafaeval
 colorama
 typing-extensions
-#triton
+triton
 sentence-transformers
 torch_geometric
 networkx
