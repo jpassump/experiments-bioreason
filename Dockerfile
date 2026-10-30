@@ -18,11 +18,11 @@ RUN pip install -e ./BioReason-Pro --no-deps
 
 COPY experiments-bioreason/requirements.txt .
 
-COPY experiments-bioreason/gpu_requirements.txt .
+#COPY experiments-bioreason/gpu_requirements.txt .
 
 RUN pip install -r requirements.txt --no-deps
 
-RUN pip install -r gpu_requirements.txt --no-deps
+#RUN pip install -r gpu_requirements.txt --no-deps
 
 RUN pip install flash-attn --no-build-isolation --no-cache-dir
 
