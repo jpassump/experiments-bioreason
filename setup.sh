@@ -11,9 +11,11 @@ pip install esm==3.4.0 --no-deps
 # Everything else (torch, vllm, transformers, unsloth, lightning, ...)
 pip install -e . --no-deps
 
+#pip install -e . --constraint <(echo "torch==2.7.0a0+7c8ec84dab.nv25.3")
+
 cd ../experiments-bioreason
 
-pip install -r requirements.txt
+pip install -r requirements.txt --no-deps
 
 # flash-attn last: it builds against the already-installed torch
 pip install flash-attn --no-build-isolation --no-cache-dir
