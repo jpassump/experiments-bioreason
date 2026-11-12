@@ -1,5 +1,5 @@
 torch>=2.6.0,<2.8.0
-#torchvision
+torchvision
 transformers<5.0.0
 accelerate
 datasets
